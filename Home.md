@@ -1,7 +1,6 @@
 Welcome to the next.filmfest.by wiki!
 
 * Plan of work
-
 ** Dockerfile
 ** deploy on Dzianis' laptop
 ** film page model
