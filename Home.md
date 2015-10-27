@@ -1,8 +1,8 @@
 Welcome to the next.filmfest.by wiki!
 
 Plan of work
-* Dockerfile
-* deploy on Dzianis' laptop
+* Dockerfile - done 
+* deploy on Dzianis' laptop - done
 * film page model
 * results page model
 * load data (films, jury, results), fixtures
